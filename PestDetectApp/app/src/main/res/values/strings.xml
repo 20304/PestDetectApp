@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">作物病虫害识别</string>
+    
+    <!-- 主界面 -->
+    <string name="title_crop_detection">作物病虫害识别</string>
+    <string name="subtitle_crop_detection">拍照或选择图片，AI自动识别病虫害</string>
+    <string name="btn_take_photo">拍照识别</string>
+    <string name="btn_select_gallery">从相册选择</string>
+    <string name="hint_no_image">请拍照或选择图片进行识别</string>
+    <string name="supported_crops">支持的作物</string>
+    
+    <!-- 权限提示 -->
+    <string name="permission_camera_required">需要相机权限才能拍照</string>
+    <string name="permission_storage_required">需要存储权限才能选择图片</string>
+    <string name="no_camera_app">没有可用的相机应用</string>
+    
+    <!-- 识别结果 -->
+    <string name="result_crop">作物：%s</string>
+    <string name="result_disease">病虫害：%s</string>
+    <string name="result_confidence">置信度：%.1f%%</string>
+    <string name="result_treatment">防治建议</string>
+    <string name="treatment_advice">1. 及时清除病株\n2. 使用对应农药防治\n3. 加强田间管理</string>
+    
+    <!-- 作物详情 -->
+    <string name="title_crop_detail">%s - 病虫害详情</string>
+    
+    <!-- 错误提示 -->
+    <string name="error_load_image">图片加载失败</string>
+    <string name="error_no_model">模型未加载</string>
+    <string name="error_inference">识别失败，请重试</string>
+</resources>
